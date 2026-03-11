@@ -19,9 +19,7 @@ public class EmployeeBonus {
         if (years > 5) {
             bonus = salary * 0.05;
         }
-
         System.out.println("Bonus amount = " + bonus);
-
         sc.close();
     }
 }
